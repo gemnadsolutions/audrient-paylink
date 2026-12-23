@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0913">
+<meta name="description" content="Explore smartphone installment inquiries with Audrient PayLink. Tell us which phone you want and discuss your payment options.">
+<title>Audrient PayLink — A smarter way to own your next phone</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0913;--surface:#151123;--surface2:#201733;--violet:#9274ff;--violet2:#bba9ff;--lime:#b9f64a;--orange:#ff9b32;--white:#f8f7fd;--muted:#b7b0c9;--border:#ffffff17;--container:1240px;--ui-radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:104px}body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.6;background:var(--bg);color:var(--white);overflow-x:hidden;-webkit-font-smoothing:antialiased}a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid var(--lime);outline-offset:4px}button[disabled]{opacity:.7;cursor:wait}::selection{background:var(--lime);color:#100f19}.wrap{max-width:var(--container);margin:auto;padding:0 44px}.brand{font-size:24px;letter-spacing:-1.5px;line-height:1;white-space:nowrap;color:#fff;font-weight:730}.brand span{font-weight:500;color:#babae8}.brand span b{color:var(--lime);font-weight:500}.header{position:sticky;top:0;z-index:50;background:#0b0913d9;backdrop-filter:blur(24px);border-bottom:1px solid #ffffff0d}.nav{min-height:82px;display:flex;justify-content:space-between;align-items:center;gap:30px}.links{display:flex;gap:28px;align-items:center;font-size:14px;font-weight:550;color:#c1b9cf}.links a{transition:color .2s}.links a:hover{color:var(--lime)}.btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;min-height:53px;border-radius:11px;padding:13px 24px;font-size:15px;font-weight:700;line-height:1.2;border:1px solid transparent;transition:transform .25s,box-shadow .25s,background .25s;white-space:nowrap}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--lime);color:#17240a;box-shadow:0 0 28px #b9f64a19}.btn-primary:hover{background:#d2ff79;box-shadow:0 0 34px #b9f64a44}.btn-ghost{color:#f4efff;border-color:#ffffff26;background:#ffffff09;backdrop-filter:blur(15px)}.btn-ghost:hover{background:#ffffff13;border-color:#bba9ff70}.nav .btn{min-height:44px;padding:10px 20px}.menu-toggle{display:none;color:white;border:1px solid #ffffff2b;background:#ffffff10;border-radius:10px;padding:8px 13px;font-size:14px}.scrollbar{position:absolute;bottom:0;height:2px;left:0;width:0;background:linear-gradient(90deg,#7b56f5,var(--lime))}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:690px;display:flex;align-items:center}.hero-img{position:absolute;inset:0 0 0 24%;background:none;z-index:-3;transform:scale(1.02);transition:transform .16s linear;will-change:transform}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0913 0%,#0b0913 20%,#0b0913e0 34%,#0b091363 56%,transparent 86%);z-index:-2}.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#0b0913 0%,transparent 22%),radial-gradient(ellipse at 5% 50%,#42269122,transparent 60%)}.hero .wrap{width:100%;padding-top:70px;padding-bottom:92px}.hero-copy{max-width:690px}.eyebrow{display:flex;gap:12px;align-items:center;font-size:13px;font-weight:650;text-transform:uppercase;letter-spacing:2px;color:#d1c7fa}.eyebrow:before{content:"";width:26px;height:2px;border-radius:2px;background:linear-gradient(90deg,#a685ff,#b9f64a);box-shadow:0 0 10px #9d76ff55}.hero h1{font-size:clamp(58px,7.6vw,108px);letter-spacing:-.078em;font-weight:760;line-height:.98;margin:23px 0 22px;max-width:740px}.hero h1 span{display:block;color:#c9b8ff;letter-spacing:-.08em;background:linear-gradient(110deg,#f4efff 0%,#bca5ff 52%,#8c67ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:510px;color:#cbc3de;font-size:19px;line-height:1.65;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.hero-bottom{display:flex;align-items:center;gap:9px;color:#c3bcd2;font-size:14px;margin-top:24px}.check{width:22px;height:22px;display:inline-grid;place-items:center;font-size:12px;font-weight:750;border:1px solid #b9f64a5a;color:#b9f64a;border-radius:50%;flex-shrink:0}.floatcard{position:absolute;right:max(44px,calc((100vw - 1152px)/2));bottom:46px;padding:16px 20px;border:1px solid #d7c8ff38;background:linear-gradient(150deg,#372858b8,#171122b8);backdrop-filter:blur(20px);border-radius:18px;display:flex;gap:13px;align-items:center;box-shadow:0 18px 55px #0008;animation:lift 5.2s ease-in-out infinite}.floatcard .dot{width:44px;height:44px;background:linear-gradient(145deg,#bda4ff,#6e43f4);border-radius:13px;color:#1b1230;display:grid;place-items:center;font-size:26px;font-weight:700;box-shadow:0 0 25px #9f79ff36}.floatcard strong{display:block;font-size:16px}.floatcard small{display:block;color:#d1c7e7;font-size:13px}@keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}.hero-line{height:1px;background:linear-gradient(90deg,transparent,#a783ff88,#b9f64a52,transparent)}
+section{padding:100px 0}.section-label{color:#a695cb;font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-bottom:14px}.section-title{font-size:clamp(38px,4.8vw,64px);font-weight:720;line-height:1.11;letter-spacing:-.055em;margin:0 0 17px}.section-title em{font-style:normal;color:#c3affd}.section-desc{font-size:17px;color:var(--muted);max-width:640px;line-height:1.7;margin:0}.intro{position:relative;isolation:isolate}.intro:after{position:absolute;content:"";width:700px;height:700px;top:-320px;right:-260px;background:radial-gradient(ellipse,#6c39ed17,transparent 67%);z-index:-1}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.intro-copy{max-width:570px}.feature-stack{display:grid;gap:12px}.feature{border:1px solid var(--border);border-radius:17px;padding:20px 25px;background:linear-gradient(120deg,#ffffff09,#ffffff02);display:flex;align-items:flex-start;gap:18px;transition:transform .25s,border-color .25s,background .25s}.feature:hover{transform:translateX(4px);border-color:#a07dff61;background:#a07dff0c}.feature-symbol{display:grid;place-items:center;width:47px;height:47px;flex-shrink:0;border-radius:12px;background:#9a72ff1c;border:1px solid #a985ff38;color:#c9b4ff;font-size:27px;font-weight:500}.feature:nth-child(2) .feature-symbol{color:#d0ff88;background:#b9f64a12;border-color:#b9f64a38}.feature:nth-child(3) .feature-symbol{color:#ffb56a;background:#ff9b3214;border-color:#ff9b3234}.feature h3{font-size:18px;margin:0 0 3px;letter-spacing:-.35px}.feature p{font-size:14px;color:var(--muted);margin:0;line-height:1.5}
+.gallery{padding-top:28px;padding-bottom:100px}.gallery-panel{position:relative;overflow:hidden;border:1px solid #b9a3ff2c;border-radius:28px;min-height:480px;background:#18102b;box-shadow:0 24px 90px #0006;isolation:isolate}.gallery-panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-2;transition:transform .7s ease}.gallery-panel:hover img{transform:scale(1.035)}.gallery-panel:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#100a21e8 0%,#100a2150 29%,transparent 65%)}.gallery-caption{position:absolute;left:28px;bottom:27px;padding:20px 24px;border-radius:17px;border:1px solid #ffffff2c;background:#171122a0;backdrop-filter:blur(18px);max-width:510px;box-shadow:0 14px 38px #0004}.gallery-caption h3{font-size:25px;line-height:1.2;letter-spacing:-.8px;margin:0 0 7px}.gallery-caption p{font-size:15px;color:#d2c9e1;margin:0}.gallery-cap-note{font-size:13px;color:#b2a8ca;margin:12px 2px 0}
+.process{background:linear-gradient(180deg,#100d1a,#100b1a);border-block:1px solid #ffffff09;position:relative;overflow:hidden;isolation:isolate}.process:before{content:"";position:absolute;z-index:-1;width:850px;height:700px;left:50%;top:0;transform:translateX(-50%);background:radial-gradient(ellipse,#7144ef13,transparent 70%)}.center{text-align:center}.center .section-desc{margin-inline:auto}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:45px}.step{position:relative;overflow:hidden;isolation:isolate;min-height:265px;border-radius:22px;border:1px solid #ffffff14;background:linear-gradient(160deg,#251b39db,#15101e);padding:28px;transition:transform .25s,border-color .25s}.step:hover{transform:translateY(-6px);border-color:#9d74ff66}.step:after{content:"";position:absolute;z-index:-1;width:160px;height:160px;top:-50px;right:-35px;border:26px solid #ac89ff10;border-radius:50%;box-shadow:0 0 0 18px #9671f809}.step:nth-child(2):after{border-color:#b9f64a0d;box-shadow:0 0 0 18px #b9f64a06}.step:nth-child(3):after{border-color:#ff9b3210;box-shadow:0 0 0 18px #ff9b3205}.step-no{font-size:14px;color:#baa7f0;font-weight:650;letter-spacing:1px}.step:nth-child(2) .step-no{color:#ccf88e}.step:nth-child(3) .step-no{color:#ffbd78}.step h3{font-size:27px;line-height:1.16;letter-spacing:-.9px;margin:57px 0 12px}.step p{font-size:16px;color:var(--muted);margin:0;line-height:1.6}
+.options{position:relative}.option-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:37px}.option{display:flex;flex-direction:column;justify-content:space-between;min-height:240px;border-radius:24px;border:1px solid #ffffff16;padding:28px;background:radial-gradient(ellipse at 92% 0%,#6b3dce36,transparent 70%),#151021;transition:transform .3s,border-color .3s}.option:nth-child(2){background:radial-gradient(ellipse at 92% 0%,#a9e2421c,transparent 70%),#151421}.option:hover{transform:translateY(-4px);border-color:#b794ff62}.option .option-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.option .option-symbol{font-size:32px;color:#baa3ff}.option:nth-child(2) .option-symbol{color:#b9f64a}.option h3{font-size:25px;letter-spacing:-.7px;margin:25px 0 7px}.option p{color:var(--muted);margin:0;font-size:16px;max-width:410px}.option .btn{align-self:flex-start;min-height:42px;margin-top:24px;padding:10px 17px;font-size:14px}
+.faq{padding-top:76px;padding-bottom:90px;border-top:1px solid #ffffff10}.faq-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:65px}.faq-list details{border-bottom:1px solid #ffffff16;padding:23px 0}.faq-list details:first-child{padding-top:0}.faq-list summary{list-style:none;cursor:pointer;font-weight:650;font-size:17px;line-height:1.4;display:flex;justify-content:space-between;align-items:center;gap:18px}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary:after{content:"+";font-size:24px;line-height:1;color:#b79afc;font-weight:400;flex-shrink:0}.faq-list details[open] summary:after{content:"−"}.faq-list p{font-size:16px;color:var(--muted);margin:13px 22px 0 0}
+.inquiry{position:relative;isolation:isolate;background:linear-gradient(155deg,#201335,#120e20 58%,#0d0b16);border-top:1px solid #a78bfa27;overflow:hidden}.inquiry:before{content:"";position:absolute;z-index:-1;width:800px;height:800px;left:-420px;bottom:-420px;border:1px solid #a587ff30;border-radius:50%;box-shadow:0 0 0 66px #a587ff0b,0 0 0 138px #a587ff07,0 0 0 218px #a587ff04}.inquiry-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;align-items:start}.form-side{padding-top:15px}.form-side .section-title{font-size:clamp(44px,5.2vw,67px)}.form-side .section-desc{margin-bottom:25px}.form-side .note-block{display:grid;gap:14px;margin-top:33px}.note-block div{display:flex;gap:11px;align-items:center;color:#d0c7e0;font-size:15px}.email-link{color:#c9b6ff;font-size:16px;display:inline-block;margin-top:30px;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}.form-card{position:relative;padding:33px;border:1px solid #b8a1ff2d;background:linear-gradient(145deg,#261c3bdf,#171225d9);border-radius:26px;backdrop-filter:blur(18px);box-shadow:0 24px 75px #0005}.form-card h3{font-size:27px;margin:0 0 4px;letter-spacing:-.9px}.form-card>p{color:#bfb6d2;font-size:14px;margin:0 0 25px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:17px}.field{display:flex;flex-direction:column;gap:7px;min-width:0}.field-wide{grid-column:1/-1}.field label{font-size:14px;font-weight:650;color:#f2ecff}.field input,.field textarea,.field select{width:100%;min-height:50px;border:1px solid #ffffff1c;background:#0e0a19a8;border-radius:11px;padding:12px 14px;color:var(--white);font-size:16px;outline-offset:2px}.field input::placeholder,.field textarea::placeholder{color:#88809a}.field textarea{resize:vertical;min-height:110px}.field select{appearance:none;padding-right:34px;background-image:linear-gradient(45deg,transparent 50%,#b6a0f8 50%),linear-gradient(135deg,#b6a0f8 50%,transparent 50%);background-position:calc(100% - 19px) 22px,calc(100% - 13px) 22px;background-size:6px 6px,6px 6px;background-repeat:no-repeat}.field select option{background:#181224;color:#f5f2ff}.consent{display:flex;align-items:flex-start;gap:11px;color:#c7bedb;font-size:13px;line-height:1.5;margin:19px 0}.consent input{margin-top:3px;width:17px;height:17px;accent-color:var(--lime);flex-shrink:0}.send{width:100%;border:none;min-height:54px;font-size:16px}.form-note{font-size:13px;color:#afa3c8;text-align:center;margin:10px 0 0}.fallback{margin-top:16px;padding:15px;border-radius:12px;background:#b9f64a0c;border:1px solid #b9f64a2e;color:#d7f5b5;font-size:14px}.fallback[hidden]{display:none}.fallback p{margin:0 0 10px}.fallback textarea{width:100%;min-height:125px;border:1px solid #ffffff20;background:#0b0913;color:#e7e0f5;padding:11px;border-radius:8px;font-size:13px;resize:vertical}.fallback .btn{font-size:14px;padding:8px 13px;min-height:38px;margin-top:10px}.footer{padding:27px 0;background:#090710;border-top:1px solid #ffffff10;color:#a49ab9}.footer .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px}.footer .brand{font-size:20px}.footer small{font-size:13px}.footer a{font-size:14px}.footer a:hover{color:var(--lime)}
+.js .reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s ease}.js .reveal.visible{opacity:1;transform:translateY(0)}.js .reveal.delay{transition-delay:.13s}
+@media(max-width:1050px){.wrap{padding:0 30px}.links{gap:19px}.hero{min-height:650px}.hero h1{font-size:86px}.hero-img{left:17%}.floatcard{right:30px;bottom:30px}.intro-grid,.inquiry-grid{gap:36px}.faq-grid{gap:40px}}
+@media(max-width:760px){html{scroll-padding-top:80px}.wrap{padding:0 22px}.nav{min-height:70px;gap:12px}.brand{font-size:21px}.nav>.btn{display:none}.menu-toggle{display:block}.links{position:absolute;display:none;flex-direction:column;align-items:flex-start;gap:20px;left:0;top:70px;width:100%;background:#100c1a;padding:23px;box-shadow:0 18px 40px #0006}.links.open{display:flex}.hero{min-height:0;display:block}.hero .wrap{padding-top:53px;padding-bottom:375px}.hero h1{font-size:clamp(53px,13vw,73px);letter-spacing:-.07em}.hero p{font-size:17px}.hero-img{inset:auto 0 0;height:390px;background-position:72% 50%;transform:none!important}.hero:before{background:linear-gradient(180deg,#0b0913 0%,#0b0913 46%,#0b091300 65%,transparent 100%)}.hero:after{background:linear-gradient(0deg,#0b0913 0%,transparent 12%)}.floatcard{bottom:25px;right:20px;padding:12px 14px;max-width:250px}.floatcard .dot{width:36px;height:36px;font-size:21px}.floatcard strong{font-size:14px}.floatcard small{font-size:12px}section{padding:68px 0}.intro-grid,.faq-grid,.inquiry-grid{grid-template-columns:1fr;gap:31px}.section-title{font-size:42px}.intro-copy{max-width:none}.gallery{padding:0 0 68px}.gallery-panel{min-height:400px;border-radius:20px}.gallery-panel img{object-position:50% center}.gallery-caption{left:14px;right:14px;bottom:14px;padding:15px;max-width:none}.gallery-caption h3{font-size:20px}.gallery-caption p{font-size:13px}.steps,.option-grid{grid-template-columns:1fr;gap:13px;margin-top:30px}.step{min-height:204px;padding:24px}.step h3{margin-top:34px}.option{min-height:215px;padding:24px}.faq{padding:60px 0}.form-side{padding:0}.form-side .section-title{font-size:47px}.form-side .note-block{margin-top:20px}.email-link{margin-top:20px}.form-card{padding:22px;border-radius:20px}.fields{grid-template-columns:1fr;gap:15px}.field-wide{grid-column:auto}.footer .wrap{flex-direction:column;align-items:flex-start;gap:12px}}
+@media(max-width:400px){.actions{flex-direction:column;align-items:stretch}.hero .wrap{padding-bottom:330px}.hero-img{height:340px}.hero-bottom{font-size:13px;align-items:flex-start}.gallery-panel{min-height:350px}.feature{padding:17px}.form-card{padding:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.js .reveal{opacity:1!important;transform:none!important}.hero-img{transform:none!important}}
+
+/* Original lower-page gallery tuning retained. */
+.gallery-panel img{object-position:center 57%}
+.gallery-panel:after{background:linear-gradient(90deg,#100a2180,transparent 65%),linear-gradient(0deg,#100a21b8,transparent 40%)}
+
+/* Full-bleed cinematic hero and compact translucent navigation */
+.header{height:82px;margin-bottom:-82px;padding:13px 26px 0;top:0;background:transparent;border:0;backdrop-filter:none;z-index:50}
+.header .nav{height:62px;min-height:0;max-width:1320px;padding:0 18px 0 24px;border:1px solid #d6c0ff32;border-radius:18px;background:linear-gradient(135deg,#171124b9,#17112491);backdrop-filter:blur(22px) saturate(135%);box-shadow:0 8px 36px #07040d55,0 0 20px #9361ff14;gap:25px}
+.header .brand{font-size:23px;letter-spacing:-1px}
+.header .links{gap:26px;font-size:14px;color:#e0d6ef}
+.header .nav .btn{border-radius:10px;min-height:40px;padding:10px 16px;font-size:14px}
+.header .scrollbar{bottom:3px;opacity:.75;border-radius:10px}
+.hero{display:block;position:relative;padding:0;min-height:clamp(760px,100svh,1000px);isolation:isolate;overflow:hidden;background:#0b0913}
+.hero-media{position:absolute;inset:0;overflow:hidden;z-index:-5;background:#171026}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 33%;background:none;z-index:auto;transform:scale(1.006);transition:transform .23s ease;will-change:transform}
+.hero:before{inset:0;z-index:-4;background:linear-gradient(180deg,#0906119e 0%,#0b09131b 15%,transparent 29%,transparent 43%,#0b091361 69%,#0b0913 100%)}
+.hero:after{z-index:-3;inset:0;background:radial-gradient(ellipse at 85% 4%,#9c4cff22,transparent 48%),linear-gradient(90deg,#110b2249 0%,transparent 35%,transparent 70%,#17072b3d 100%),linear-gradient(0deg,#0b0913 0%,#0b09136c 20%,transparent 52%)}
+.hero-light-grid{z-index:-2;position:absolute;inset:auto 0 0;height:31%;pointer-events:none;opacity:.4;background-image:linear-gradient(#a98cfa14 1px,transparent 1px),linear-gradient(90deg,#a98cfa14 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(0deg,#000,transparent);transform-origin:bottom center;transform:perspective(450px) rotateX(28deg)}
+.hero-light-orbit{position:absolute;z-index:-1;pointer-events:none;border:1px solid #b795ff46;border-radius:50%;box-shadow:0 0 13px #a773ff29,inset 0 0 13px #a773ff29;opacity:.64;transform:rotate(-15deg)}
+.hero-orbit-a{width:960px;height:360px;bottom:-205px;right:-280px}.hero-orbit-b{width:770px;height:275px;bottom:-148px;right:-155px;border-color:#b9f64a2b;box-shadow:0 0 18px #b9f64a0f}
+.hero .wrap.hero-layout{max-width:1320px;min-height:inherit;position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(290px,.69fr);align-items:end;gap:clamp(24px,5vw,76px);padding:clamp(330px,43vh,450px) 42px 48px}
+.hero-copy{position:relative;max-width:660px;min-width:0;z-index:2}
+.hero-glass{padding:26px 31px 25px;border-radius:26px;background:linear-gradient(145deg,#211832e3,#130e20d1 76%);backdrop-filter:blur(21px) saturate(135%);border:1px solid #c7aeff4a;box-shadow:0 30px 85px #0006,0 0 55px #723af026,inset 0 1px 0 #ffffff1c;overflow:hidden}
+.hero-glass:before{content:"";position:absolute;left:13%;right:13%;height:1px;top:0;background:linear-gradient(90deg,transparent,#d7bfff 53%,transparent);box-shadow:0 0 16px 2px #9e65ff5b}
+.hero-glass:after{content:"";position:absolute;pointer-events:none;right:-75px;bottom:-125px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,#a87bff24,transparent 70%);z-index:-1}
+.hero-kicker{display:flex;align-items:center;gap:9px;color:#d5c7f6;font-size:12px;font-weight:700;letter-spacing:1.5px}
+.hero-kicker-mark{width:20px;height:2px;background:linear-gradient(90deg,#a76bff,var(--lime));border-radius:10px;box-shadow:0 0 12px #ac82ff80}
+.hero h1{font-size:clamp(43px,4.65vw,70px);line-height:1.04;font-weight:760;letter-spacing:-.065em;max-width:none;margin:14px 0 13px;text-shadow:0 3px 24px #0005}
+.hero h1 span{display:block;letter-spacing:-.068em;color:#c5adff;background:linear-gradient(100deg,#eee5ff 0%,#bd9aff 48%,#a87af8 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:0 0 32px #a567ff24}
+.hero p{max-width:520px;font-size:16px;line-height:1.58;color:#d5cce3;margin:0 0 20px}
+.hero .actions{gap:10px}
+.hero .actions .btn{min-height:48px;padding:12px 20px;font-size:15px}
+.hero .btn-primary{box-shadow:0 0 25px #b9f64a2b,inset 0 1px 0 #edffc2}
+.hero .btn-ghost{border-color:#c0a5ff43;background:#fbf5ff13}
+.hero-bottom{margin-top:15px;align-items:center;font-size:13px;color:#d5cbe5}
+.hero-interface{width:min(100%,390px);justify-self:end;align-self:end;position:relative;isolation:isolate;margin:0 13px 10px 0;perspective:1000px;z-index:3}
+.interface-echo{position:absolute;z-index:-1;inset:10px 0 -8px 18px;background:linear-gradient(145deg,#6546a238,#48356e2b);border:1px solid #b594ff52;border-radius:25px;transform:rotate(5deg);backdrop-filter:blur(11px);box-shadow:0 0 35px #8a63ed20}
+.interface-card{position:relative;border-radius:23px;border:1px solid #d7c2ff4d;padding:19px;background:linear-gradient(153deg,#2f2146ef,#1b142be5 63%);box-shadow:0 32px 70px #0007,0 0 36px #a87cff2d,inset 0 1px 0 #ffffff28;backdrop-filter:blur(26px) saturate(150%);transform:rotateY(-5deg) rotateZ(-2deg);animation:heroFloat 6s ease-in-out infinite}
+@keyframes heroFloat{0%,100%{transform:translateY(0) rotateY(-5deg) rotateZ(-2deg)}50%{transform:translateY(-9px) rotateY(-4deg) rotateZ(-1.6deg)}}
+.interface-head{display:flex;align-items:center;gap:12px}.ui-phone{position:relative;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(140deg,#d9c4ff,#8858ff);box-shadow:0 7px 19px #9865ff55;flex-shrink:0}.ui-phone:before{content:"";width:16px;height:26px;border:2px solid #24143f;border-radius:4px}.ui-phone:after{content:"";position:absolute;bottom:11px;left:20px;width:3px;height:3px;border-radius:50%;background:#24143f}
+.interface-name{font-size:17px;font-weight:720;letter-spacing:-.4px;line-height:1.25}.interface-sub{font-size:13px;color:#bdb0d1;margin-top:2px}.ui-signal{margin-left:auto;display:flex;gap:3px;align-items:end;flex-shrink:0}.ui-signal i{width:4px;background:#d4b7ff67;border-radius:2px;height:6px}.ui-signal i:nth-child(2){height:10px}.ui-signal i:nth-child(3){height:14px;background:#b9f64aa8}
+.ui-divider{height:1px;margin:14px 0 11px;background:linear-gradient(90deg,#c6b0ff50,transparent)}
+.ui-row{display:flex;align-items:center;gap:11px;padding:9px 10px;background:#0b071843;border:1px solid #d2baff12;border-radius:12px;margin:7px 0;font-size:14px;font-weight:650;line-height:1.3;color:#f3ecff}
+.ui-row small{display:block;color:#b9aeca;font-size:12px;line-height:1.3;margin-top:4px;font-weight:450}
+.ui-icon{width:33px;height:33px;border-radius:9px;display:grid;place-items:center;flex-shrink:0;border:1px solid currentColor}
+.ui-icon.violet{color:#c1a2ff;background:#ac83ff1b}.ui-icon.lime{color:#b9f64a;background:#b9f64a12}.ui-icon.orange{color:#ffb973;background:#ff9b3214}
+.ui-device{width:10px;height:17px;border:1.5px solid currentColor;border-radius:3px}
+.ui-message{position:relative;width:15px;height:12px;border:1.5px solid currentColor;border-radius:3px}.ui-message:after{content:"";position:absolute;bottom:-3px;left:3px;width:4px;height:4px;border-left:1.5px solid currentColor;transform:skewY(-35deg)}
+.ui-plan{width:15px;height:14px;border:1.5px solid currentColor;border-radius:3px;position:relative}.ui-plan:before{content:"";position:absolute;top:3px;left:2px;right:2px;height:1.5px;background:currentColor;box-shadow:0 4px 0 currentColor}
+.interface-action{display:block;text-align:center;border-radius:10px;padding:9px 14px;margin-top:13px;background:linear-gradient(115deg,#bba0ff,#9067fc);color:#170c2c;font-size:14px;font-weight:750;box-shadow:0 8px 22px #9265ff35}
+.interface-action:hover{background:#d9c5ff}
+.interface-halo{position:absolute;z-index:-2;inset:auto 0 -13px 0;height:38px;border-radius:50%;background:radial-gradient(ellipse,#a46dff76 0%,transparent 71%);filter:blur(16px)}
+@media(min-width:1500px){.hero .wrap.hero-layout{max-width:1480px;padding-inline:60px}.hero h1{font-size:73px}}
+@media(max-width:1050px){.header{padding-inline:18px}.header .nav{padding-inline:17px;gap:16px}.header .links{gap:17px;font-size:13px}.hero{min-height:720px}.hero .wrap.hero-layout{grid-template-columns:minmax(0,1.15fr) minmax(258px,.85fr);gap:26px;padding:318px 28px 37px}.hero h1{font-size:clamp(41px,5vw,57px)}.hero-glass{padding:22px 23px}.hero-interface{margin-right:5px}.interface-card{padding:15px}.hero .actions .btn{padding:11px 16px}.hero-kicker{font-size:11px}}
+@media(max-width:760px){.header{height:71px;margin-bottom:-71px;padding:8px 12px 0}.header .nav{height:54px;min-height:54px;padding:0 14px;border-radius:14px;gap:10px}.header .brand{font-size:20px}.header .menu-toggle{background:#d5c1ff14;border:1px solid #d5c1ff43;border-radius:9px;padding:7px 11px}.header .links{top:61px;left:12px;right:12px;width:auto;border:1px solid #d5c1ff30;border-radius:13px;background:#151022ef;backdrop-filter:blur(20px);padding:19px;gap:18px}.header .scrollbar{bottom:3px}.hero{min-height:0}.hero-media{height:clamp(315px,70vw,440px);inset:0 0 auto}.hero-img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 28%;transform:none!important}.hero:before{inset:0 0 auto;height:clamp(315px,70vw,440px);background:linear-gradient(180deg,#09061198 0%,transparent 24%,transparent 55%,#0b0913 100%)}.hero:after{inset:0 0 auto;height:clamp(315px,70vw,440px);background:radial-gradient(ellipse at 80% 15%,#983eff20,transparent 72%)}.hero .wrap.hero-layout{display:flex;flex-direction:column;align-items:stretch;min-height:0;gap:23px;padding:clamp(250px,59vw,360px) 18px 43px}.hero-copy{max-width:none}.hero-glass{padding:23px;border-radius:21px}.hero h1{font-size:clamp(44px,10vw,60px);margin:15px 0 13px;line-height:1.05}.hero p{font-size:16px;margin-bottom:20px}.hero .actions{flex-direction:row;flex-wrap:wrap}.hero-bottom{font-size:12px;margin-top:16px}.hero-kicker{letter-spacing:1px;font-size:10px}.hero-interface{width:100%;max-width:360px;align-self:center;justify-self:auto;margin:0 6px 1px 0}.interface-card{padding:17px;transform:rotate(-1deg);animation:heroFloatMobile 6s ease-in-out infinite}.interface-echo{inset:7px 0 -6px 12px;transform:rotate(3deg)}.hero-light-grid{height:45%}.hero-orbit-a{right:-410px;bottom:-240px}.hero-orbit-b{right:-320px;bottom:-195px}}
+@keyframes heroFloatMobile{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-5px) rotate(-.55deg)}}
+@media(max-width:390px){.hero .wrap.hero-layout{padding-inline:14px}.hero-glass{padding:19px}.hero h1{font-size:41px}.hero .actions .btn{font-size:14px;min-height:45px;padding:10px 16px}.hero .actions{gap:9px}.hero-bottom{align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){.hero-img{transform:none!important}.interface-card{animation:none!important;transform:none!important}}
+
+/* Compact full-width smartphone market-price ticker. */
+.phone-price-ticker{position:relative;padding:13px 0 9px;background:linear-gradient(105deg,#141021 0%,#100c1a 55%,#100e19 100%);border-bottom:1px solid #bba3ff24;overflow:hidden}
+.phone-ticker-shell{display:flex;align-items:center;gap:0;max-width:100%}
+.phone-ticker-meta{flex:0 0 205px;min-width:205px;padding:2px 14px 2px 24px;border-right:1px solid #bd9cff24;position:relative;z-index:2}
+.phone-ticker-heading{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:700;line-height:1.3;white-space:nowrap;color:#eee7fd}
+.ticker-glow-line{height:14px;width:2px;background:linear-gradient(0deg,#8b5cff,#b9f64a);border-radius:3px;box-shadow:0 0 9px #a376ff90}
+.phone-ticker-note{display:block;color:#a79bbd;font-size:12px;line-height:1.4;margin:5px 0 4px}
+.ticker-playback{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:1px 0;color:#c7baea;font-size:12px;line-height:1.4;cursor:pointer}.ticker-playback:hover{color:#b9f64a}
+.ticker-pause-symbol{width:9px;height:9px;border-left:2px solid currentColor;border-right:2px solid currentColor;display:block}
+.phone-price-ticker.is-paused .ticker-pause-symbol{width:0;height:0;border-left:7px solid currentColor;border-right:0;border-top:4px solid transparent;border-bottom:4px solid transparent}
+.phone-ticker-viewport{flex:1;min-width:0;overflow:hidden;position:relative;mask-image:linear-gradient(90deg,transparent,#000 15px,#000 calc(100% - 28px),transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 15px,#000 calc(100% - 28px),transparent)}
+.phone-ticker-track{display:flex;width:max-content;animation:paylinkPhoneTicker 39s linear infinite;will-change:transform}
+.phone-ticker-group{display:flex;align-items:center;gap:10px;list-style:none;margin:0;padding:0 10px 0 0;flex:none}
+.phone-ticker-card{display:flex;align-items:center;gap:10px;background:linear-gradient(145deg,#24203a9b,#171226b5);border:1px solid #c7b0ff24;border-radius:13px;min-width:238px;max-width:238px;height:75px;padding:8px 10px;box-shadow:inset 0 1px 0 #ffffff11;flex:none}
+.ticker-device-thumb{position:relative;width:55px;height:55px;flex:0 0 55px;display:grid;place-items:center;border-radius:10px;background:#f0edf7;overflow:hidden;border:1px solid #c6b5ed37}
+.ticker-device-thumb img{z-index:1;width:100%;height:100%;object-fit:contain;display:block;mix-blend-mode:multiply;padding:2px;background:#f0edf7}
+.ticker-device-thumb img[hidden]{display:none}
+.ticker-phone-fallback{position:absolute;inset:auto;width:18px;height:34px;border:2px solid #7254bb;border-radius:4px;background:linear-gradient(155deg,#c7b6fa,#a584f4,#5b428e);opacity:.65}.ticker-phone-fallback:before{content:"";position:absolute;left:5px;right:5px;top:2px;height:2px;background:#584389;border-radius:2px}
+.ticker-phone-info{display:flex;flex-direction:column;justify-content:center;gap:2px;min-width:0;line-height:1.12}
+.ticker-phone-name{font-size:13px;font-weight:680;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#f3ebff;letter-spacing:-.15px}
+.ticker-storage{font-size:11px;color:#b7abc9}
+.ticker-price{font-size:15px;color:#b9f64a;font-weight:720;letter-spacing:-.2px;white-space:nowrap}
+.phone-ticker-disclaimer{margin:6px 24px 0;color:#a89cbd;font-size:11px;line-height:1.4}
+@keyframes paylinkPhoneTicker{0%{transform:translateX(0)}100%{transform:translateX(-33.3333333333%)}}
+.phone-price-ticker.is-paused .phone-ticker-track,.phone-ticker-viewport:hover .phone-ticker-track,.phone-ticker-viewport:focus-within .phone-ticker-track{animation-play-state:paused}
+
+@media(max-width:760px){.phone-price-ticker{padding:10px 0 7px}.phone-ticker-shell{display:block}.phone-ticker-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 16px 8px;border:0;min-width:0}.phone-ticker-heading{font-size:12px}.phone-ticker-note{font-size:10px;margin:0;line-height:1.35}.ticker-playback{font-size:11px;white-space:nowrap}.phone-ticker-viewport{mask-image:linear-gradient(90deg,transparent,#000 9px,#000 calc(100% - 16px),transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 9px,#000 calc(100% - 16px),transparent)}.phone-ticker-card{min-width:219px;max-width:219px;height:67px;padding:7px 8px;gap:8px}.ticker-device-thumb{width:49px;height:49px;flex-basis:49px}.ticker-phone-name{font-size:12px}.ticker-price{font-size:14px}.phone-ticker-disclaimer{margin:6px 16px 0;font-size:10px}}
+@media(prefers-reduced-motion:reduce){.phone-ticker-track{animation:none!important;transform:none!important;will-change:auto}.phone-ticker-viewport{overflow-x:auto;mask-image:none;-webkit-mask-image:none;scrollbar-width:thin}.phone-ticker-group[aria-hidden="true"]{display:none}.ticker-playback{display:none}}
+
+/* Island-wide merchant inquiry visual — original dark theme, no panel. */
+.merchant-network{position:relative;isolation:isolate;padding:34px 0 64px;overflow:hidden;background:radial-gradient(ellipse at 72% 53%,#261646 0%,#150e24 27%,#0b0913 63%);}
+.merchant-network::before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background-image:linear-gradient(#b196ff0b 1px,transparent 1px),linear-gradient(90deg,#b196ff0b 1px,transparent 1px);background-size:43px 43px;mask-image:radial-gradient(ellipse at 72% 52%,#000,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 72% 52%,#000,transparent 70%)}
+.merchant-network::after{content:"";position:absolute;z-index:-1;inset:auto 0 0;height:90px;background:linear-gradient(transparent,#0b0913);pointer-events:none}
+.merchant-layout{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);gap:24px;align-items:center;position:relative;min-height:550px}
+.merchant-copy{position:relative;z-index:1;max-width:465px;padding:25px 0 36px}
+.merchant-copy .section-title{font-size:clamp(42px,5.1vw,68px);line-height:1.05;letter-spacing:-.06em}
+.merchant-copy .section-title em{display:inline-block;color:#c4aaff;background:linear-gradient(105deg,#e9d9ff,#a67aff 93%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.merchant-copy .section-desc{margin-bottom:25px}
+.merchant-copy .btn{align-self:flex-start}
+.merchant-map{position:relative;min-width:0;margin:0;display:flex;flex-direction:column;align-items:center;}
+.merchant-map canvas{display:block;width:100%;height:auto;aspect-ratio:640/625;max-width:700px;filter:drop-shadow(0 0 18px #8956fa21)}
+.merchant-map figcaption{font-size:12px;line-height:1.55;color:#c1b5d6;text-align:center;max-width:94%;margin:-4px 0 0;display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap}
+.merchant-map-legend{display:inline-flex;align-items:center;gap:6px;color:#e1d8f0}
+.merchant-map-dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px #b9f64a92;display:inline-block;flex:none}
+.merchant-map-divider{width:1px;height:13px;background:#c1b5d64d}
+@media(max-width:1050px){.merchant-layout{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:8px;min-height:460px}.merchant-copy .section-title{font-size:clamp(39px,5.3vw,62px)}}
+@media(max-width:760px){.merchant-network{padding:26px 0 54px;background:radial-gradient(ellipse at 50% 66%,#24153d 0%,#0b0913 66%)}.merchant-layout{grid-template-columns:1fr;min-height:0;gap:0}.merchant-copy{padding:0;max-width:560px}.merchant-copy .section-title{font-size:clamp(39px,8.5vw,56px)}.merchant-copy .section-desc{margin-bottom:18px}.merchant-map{margin-top:12px;margin-inline:-8px}.merchant-map figcaption{font-size:11px;gap:6px}.merchant-map-divider{display:none}}
+
+
+/* How it works: small original line icons, matching existing violet/lime/amber accents */
+.step-heading{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.step-icon,.why-paylink-icon{display:inline-grid;place-items:center;width:49px;height:49px;border-radius:15px;flex:none;color:#c5afff;background:linear-gradient(145deg,#8151e63d,#5b389c24);border:1px solid #b696ff3b;box-shadow:0 8px 24px #6339c42a,inset 0 1px 0 #dccaff24}
+.step-icon{animation:paylinkIconFloat 5.6s ease-in-out infinite;will-change:transform}
+.step:nth-child(2) .step-icon{background:linear-gradient(145deg,#93d63828,#72a63714);color:#c9fc89;border-color:#b9f64a37;box-shadow:0 8px 24px #82c72d13,inset 0 1px 0 #d7ff9c24;animation-delay:-1.7s}
+.step:nth-child(3) .step-icon{background:linear-gradient(145deg,#ff9b322c,#c7722617);color:#ffc181;border-color:#ffac5135;box-shadow:0 8px 24px #e3802318,inset 0 1px 0 #ffe0bf22;animation-delay:-3.3s}
+.step-heading .step-no{margin:0;text-align:right;font-size:12px}
+.step h3{margin:32px 0 12px}
+@keyframes paylinkIconFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+
+/* Brand wordmarks: independent continuous, self-contained scrolling rail */
+.brand-loop{position:relative;overflow:hidden;padding:25px 0 31px;background:linear-gradient(180deg,#100b1a,#11101c 48%,#0e0a18);border-bottom:1px solid #c7afff14;isolation:isolate}
+.brand-loop::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 45%,#8c5bff19,transparent 67%);pointer-events:none}
+.brand-loop-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:15px}
+.brand-loop-head .section-label{letter-spacing:1.6px;margin:0;font-size:12px;color:#b9a7df}
+.brand-loop-control{display:flex;align-items:center;gap:7px;background:#ffffff07;color:#cfc5e5;border:1px solid #cdb6ff26;border-radius:8px;padding:6px 10px;min-height:29px;font:inherit;font-size:11px;cursor:pointer}
+.brand-loop-control:hover{border-color:#c6a4ff80;color:#f8f7fd}
+.brand-loop-pause{width:8px;height:9px;border-left:2px solid currentColor;border-right:2px solid currentColor}
+.brand-loop.is-paused .brand-loop-pause{width:0;height:0;border:0;border-top:4.5px solid transparent;border-bottom:4.5px solid transparent;border-left:7px solid currentColor}
+.brand-loop-viewport{overflow:hidden;max-width:1480px;margin:auto;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);padding:4px 0 8px;}
+.brand-loop-track{display:flex;width:max-content;animation:paylinkBrandMarquee 30s linear infinite;will-change:transform}
+.brand-loop-group{display:flex;align-items:center;gap:14px;list-style:none;padding:0 14px 0 0;margin:0;flex:none}
+.brand-loop-card{display:grid;place-items:center;width:clamp(142px,17vw,208px);height:80px;border:1px solid #e4dbffb3;border-radius:15px;background:linear-gradient(155deg,#fefeff,#eeeaf8);box-shadow:0 4px 14px #0004,0 0 16px #a67dff15;color:#191820;flex:none}
+.brand-wordmark{display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;line-height:1;user-select:none}
+.brand-vivo{font:500 34px/1 "Segoe UI",Arial,sans-serif;letter-spacing:-1.9px}
+.brand-honor{font:650 26px/1 "Arial",sans-serif;letter-spacing:1.1px}
+.brand-xiaomi{font:600 26px/1 "Segoe UI",Arial,sans-serif;letter-spacing:-1.1px}
+.xiaomi-mark{display:inline-grid;place-items:center;background:#ff730b;color:white;font:700 13px/1 Arial,sans-serif;letter-spacing:-1px;border-radius:8px;width:28px;height:28px;margin-right:1px}
+.brand-samsung{font:900 24px/1 "Arial Narrow","Roboto Condensed",Arial,sans-serif;letter-spacing:-1px;transform:scaleX(.92)}
+.brand-tecno{font:750 26px/1 "Segoe UI",Arial,sans-serif;letter-spacing:-.5px;color:#2879ed}
+@keyframes paylinkBrandMarquee{from{transform:translateX(0)}to{transform:translateX(-33.3333333333%)}}
+.brand-loop.is-paused .brand-loop-track,.brand-loop-viewport:hover .brand-loop-track,.brand-loop-viewport:focus-within .brand-loop-track{animation-play-state:paused}
+
+/* Why choose us: original six-benefit glass cards, cohesive with the present design */
+.why-paylink{position:relative;padding:91px 0 94px;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 15% 30%,#291c472d,transparent 68%),radial-gradient(ellipse at 83% 75%,#7faa2210,transparent 55%),#0b0913}
+.why-paylink::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(126deg,transparent 35%,#ad80fa0b 35.15%,transparent 35.3%,transparent 62%,#a480ff0b 62.15%,transparent 62.3%),radial-gradient(circle at 50% 0,#7e55e61c,transparent 58%);pointer-events:none}
+.why-paylink-copy{max-width:760px;margin:0 auto}
+.why-paylink-copy .section-title{margin-bottom:0}
+.why-paylink-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:38px}
+.why-paylink-card{isolation:isolate;position:relative;overflow:hidden;min-height:218px;border:1px solid #a78bfa25;border-radius:20px;padding:25px 26px;background:radial-gradient(ellipse at 8% 4%,#6e40be15,transparent 60%),linear-gradient(150deg,#1d162b,#120e1d);box-shadow:inset 0 1px 0 #f1e5ff06;transition:transform .3s ease,border-color .3s,box-shadow .3s}
+.why-paylink-card:nth-child(even){background:radial-gradient(ellipse at 6% 4%,#8bb92d0e,transparent 64%),linear-gradient(150deg,#1d1b29,#13101e)}
+.why-paylink-card:nth-child(even) .why-paylink-icon{color:#c5f78c;background:linear-gradient(145deg,#a0df3d21,#77aa3012);border-color:#b9f64a32;box-shadow:0 8px 20px #97c93d11,inset 0 1px 0 #d7ff9c14}
+.why-paylink-card:hover{transform:translateY(-4px);border-color:#b08aff6e;box-shadow:0 18px 35px #08041070,inset 0 1px 0 #f1e5ff15}
+.why-paylink-icon{width:45px;height:45px;border-radius:13px}
+.why-paylink-icon svg{width:23px;height:23px}
+.why-paylink-card h3{font-size:20px;line-height:1.25;font-weight:700;letter-spacing:-.45px;margin:18px 0 8px}
+.why-paylink-card p{font-size:15px;line-height:1.6;margin:0;color:var(--muted)}
+@media(max-width:1050px){.why-paylink-grid{gap:13px}.why-paylink-card{padding:22px 20px;min-height:224px}}
+@media(max-width:760px){.step h3{margin:22px 0 9px}.step-icon{width:44px;height:44px}.step-heading .step-no{font-size:12px}.brand-loop{padding:21px 0 23px}.brand-loop-card{height:64px;border-radius:12px}.brand-loop-group{gap:10px;padding-right:10px}.brand-loop-head{margin-bottom:10px}.brand-loop-head .section-label{font-size:11px}.brand-vivo{font-size:29px}.brand-honor,.brand-xiaomi,.brand-tecno{font-size:23px}.brand-samsung{font-size:21px}.xiaomi-mark{width:24px;height:24px;font-size:12px}.why-paylink{padding:66px 0}.why-paylink-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}.why-paylink-card{min-height:0;padding:19px}.why-paylink-card h3{font-size:18px}.why-paylink-card p{font-size:14px}}
+@media(max-width:500px){.why-paylink-grid{grid-template-columns:1fr;gap:11px}.why-paylink-card{padding:20px}.why-paylink-card h3{margin-top:14px}.brand-loop-card{width:148px}}
+@media(prefers-reduced-motion:reduce){.brand-loop-track,.step-icon{animation:none!important;transform:none!important;will-change:auto}.brand-loop-viewport{overflow-x:auto;mask-image:none;-webkit-mask-image:none;scrollbar-width:thin}.brand-loop-group[aria-hidden="true"]{display:none}.brand-loop-control{display:none}}
+
+
+/* Full-width smartphone showcase: supplied photograph, subtle scroll-depth motion. */
+.phone-showcase{padding:0;position:relative;isolation:isolate;overflow:hidden;background:#0e0a18;border-top:1px solid #ab8dff2e}
+.phone-showcase-figure{margin:0}
+.phone-showcase-stage{position:relative;isolation:isolate;overflow:hidden;width:100%;aspect-ratio:1942/809;background:#191327}
+.phone-showcase-image{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform:translate3d(0,var(--showcase-offset,0px),0) scale(1.026);will-change:transform;transition:transform .12s linear}
+.phone-showcase-stage::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,#0b0913a6 0%,transparent 13%,transparent 89%,#0e0a18d9 100%)}
+.phone-showcase-stage::after{content:"";position:absolute;z-index:2;pointer-events:none;inset:0;background:radial-gradient(ellipse at 50% 0%,#b697ff1d,transparent 50%);box-shadow:inset 0 1px 0 #d4bcff50}
+.phone-showcase-figure figcaption{padding:13px 18px 15px;font-size:11px;text-align:center;line-height:1.4;letter-spacing:.35px;color:#bdb0d2;background:linear-gradient(180deg,#0e0a18,#120e20);border-bottom:1px solid #a78bfa1a}
+
+/* Christmas snowfall: fixed decorative canvas with compact independent navigation switch */
+.snowfall-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:45;pointer-events:none;display:block}
+.snowfall-canvas[hidden],.snow-toggle[hidden]{display:none!important}
+.header .snow-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:39px;padding:7px 11px;flex:none;white-space:nowrap;color:#c9c0df;background:linear-gradient(145deg,#2c2440b8,#181426d4);border:1px solid #bba5ff43;border-radius:10px;font-size:12px;font-weight:650;line-height:1;transition:background .2s,border-color .2s,color .2s;cursor:pointer}
+.snow-toggle svg{flex:none}
+.header .snow-toggle[aria-pressed="true"]{color:#e8f6ff;border-color:#cbbdff88;background:linear-gradient(135deg,#5943838a,#2e2447cf);box-shadow:0 0 16px #b59aff2e}
+.header .snow-toggle:hover{border-color:#dfcfff9c;color:#fff}
+.header .nav{gap:clamp(12px,1.6vw,24px)}
+@media(max-width:1100px){.header .nav{gap:13px}.header .links{gap:14px}.header .snow-toggle{padding-inline:9px;font-size:11px}.header .nav .btn{padding-inline:13px}}
+@media(max-width:940px){.header .nav{position:relative;justify-content:flex-start;gap:9px}.header .brand{margin-right:auto}.header .nav>.btn{display:none}.header .menu-toggle{display:block;flex:none;background:#d5c1ff14;border:1px solid #d5c1ff43;border-radius:9px;padding:7px 11px}.header .links{position:absolute;display:none;flex-direction:column;align-items:flex-start;gap:18px;top:calc(100% + 7px);left:0;right:0;width:auto;border:1px solid #d5c1ff30;border-radius:13px;background:#151022ef;backdrop-filter:blur(20px);padding:19px;box-shadow:0 18px 40px #0006}.header .links.open{display:flex}.header .snow-toggle{min-height:35px;padding:7px 9px}}
+@media(max-width:760px){.phone-showcase-image{transform:translate3d(0,var(--showcase-offset,0px),0) scale(1.014)}.phone-showcase-figure figcaption{font-size:10px;letter-spacing:0;padding:9px 12px 11px}.header .nav{padding-inline:11px;gap:7px}.header .snow-toggle{gap:4px;min-height:34px;padding:6px 7px}.snow-toggle svg{width:15px;height:15px}}
+@media(max-width:370px){.header .brand{font-size:18px;letter-spacing:-1px}.header .snow-toggle{padding-inline:6px;min-width:34px}.header .snow-toggle svg{width:16px;height:16px}#snowToggleText{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.header .menu-toggle{padding-inline:8px}}
+@media(prefers-reduced-motion:reduce){.phone-showcase-image{transform:none!important;will-change:auto;transition:none!important}}
+
+</style>
+</head>
+<body>
+<canvas id="snowfallCanvas" class="snowfall-canvas" aria-hidden="true" hidden></canvas>
+<header class="header">
+<nav class="wrap nav" aria-label="Main navigation">
+<a class="brand" href="#home">Audrient <span>Pay<b>Link</b></span></a>
+<button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="links" type="button">Menu</button>
+<div class="links" id="links"><a href="#about">About</a><a href="#how">How it works</a><a href="#options">Why choose us</a><a href="#faq">FAQs</a><a href="#inquiry">Contact</a></div>
+<a class="btn btn-primary" href="#inquiry">Make an inquiry</a>
+<button class="snow-toggle" id="snowToggle" type="button" aria-label="Snowfall" aria-pressed="false" title="Turn on snowfall" hidden><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.6v18.8M3.8 7.3l16.4 9.4M3.8 16.7l16.4-9.4M9.4 5.2 12 7.8l2.6-2.6M9.4 18.8l2.6-2.6 2.6 2.6M5 10.5l3.6-1 .9-3.6M15.4 18.1l.9-3.6 3.6-1M5 13.5l3.6 1 .9 3.6M15.4 5.9l.9 3.6 3.6 1"/></svg><span id="snowToggleText">Snow off</span></button>
+</nav><div class="scrollbar" id="scrollbar" aria-hidden="true"></div>
+</header>
+<main id="home">
+<section class="hero" id="hero" aria-label="Audrient PayLink smartphone installment inquiries">
+<div class="hero-media">
+<img class="hero-img" id="heroImg" src="assets/gallery.jpg" width="1672" height="941" alt="Illustrative customer enjoying a smartphone with a salesperson behind a violet-lit shop counter" fetchpriority="high">
+</div>
+<div class="hero-light-grid" aria-hidden="true"></div>
+<div class="hero-light-orbit hero-orbit-a" aria-hidden="true"></div>
+<div class="hero-light-orbit hero-orbit-b" aria-hidden="true"></div>
+<div class="wrap hero-layout">
+<div class="hero-copy hero-glass">
+<div class="hero-kicker"><span class="hero-kicker-mark" aria-hidden="true"></span> SMARTPHONE INSTALLMENT INQUIRIES</div>
+<h1>Your dream phone.<span>Pay your way.</span></h1>
+<p>Explore your next smartphone and discuss an installment arrangement that suits your needs.</p>
+<div class="actions"><a href="#inquiry" class="btn btn-primary">Send an inquiry</a><a href="#how" class="btn btn-ghost">How it works</a></div>
+<div class="hero-bottom"><span class="check" aria-hidden="true">✓</span> No online purchase or payment required to inquire.</div>
+</div>
+<aside class="hero-interface" aria-label="How to start your smartphone inquiry">
+<div class="interface-echo" aria-hidden="true"></div>
+<div class="interface-card">
+<div class="interface-head"><span class="ui-phone" aria-hidden="true"></span><div><div class="interface-name">Audrient PayLink</div><div class="interface-sub">Smartphone inquiry</div></div><span class="ui-signal" aria-hidden="true"><i></i><i></i><i></i></span></div>
+<div class="ui-divider"></div>
+<div class="ui-row"><span class="ui-icon violet" aria-hidden="true"><span class="ui-device"></span></span><div>Choose your phone<small>Preferred device or model</small></div></div>
+<div class="ui-row"><span class="ui-icon lime" aria-hidden="true"><span class="ui-message"></span></span><div>Tell us what you need<small>Contact and inquiry details</small></div></div>
+<div class="ui-row"><span class="ui-icon orange" aria-hidden="true"><span class="ui-plan"></span></span><div>Discuss payment options<small>Explore available arrangements</small></div></div>
+<a class="interface-action" href="#inquiry">Start an inquiry</a>
+</div>
+<div class="interface-halo" aria-hidden="true"></div>
+</aside>
+</div>
+</section>
+<div class="hero-line"></div>
+<section class="phone-price-ticker" id="phonePriceTicker" aria-label="Indicative Sri Lankan smartphone retail prices">
+<div class="phone-ticker-shell">
+<div class="phone-ticker-meta">
+<div class="phone-ticker-heading"><span class="ticker-glow-line" aria-hidden="true"></span> Phone price guide</div>
+<span class="phone-ticker-note">Indicative retail prices<br>23 Dec 2026 · LKR</span>
+<button type="button" class="ticker-playback" id="tickerPlayback" aria-pressed="false" aria-label="Pause phone price ticker"><span class="ticker-pause-symbol" aria-hidden="true"></span><span id="tickerPlaybackText">Pause</span></button>
+</div>
+<div class="phone-ticker-viewport" tabindex="0" aria-label="Scrollable smartphone prices">
+<div class="phone-ticker-track"><ul class="phone-ticker-group"><li class="phone-ticker-card" data-price-source="https://presentsolution.lk/product/apple-iphone-14-sri-lanka/"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://static.skyassets.com/contentstack/assets/blt143e20b03d72047e/bltab2d565224fbb987/6319db02937b9657b5f2b803/Carousel_iPhone14_Blue_Placement01-PreOrder.png?imageManager=true&amp;impolicy=resize&amp;width=1000" alt="Apple iPhone 14" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">Apple iPhone 14</span><span class="ticker-storage">128 GB</span><strong class="ticker-price">LKR 202,999</strong></span></li><li class="phone-ticker-card" data-price-source="https://www.streetmobile.lk/products/iphone-18-pro-max"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://media.ldlc.com/r1600/ld/products/00/06/37/49/LD0006374991_0006374996_0006375001_0006375006.jpg" alt="iPhone 18 Pro Max" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">iPhone 18 Pro Max</span><span class="ticker-storage">256 GB</span><strong class="ticker-price">LKR 539,990</strong></span></li><li class="phone-ticker-card" data-price-source="https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/samsung/s-series/?per_page=36"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://cache.cil.ahamo.com/products/android/samsung-galaxy-s26-ultra-512gb-sc53g/ASC48161/ASC48161_L_01.jpg" alt="Galaxy S26 Ultra" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">Galaxy S26 Ultra</span><span class="ticker-storage">256 GB</span><strong class="ticker-price">LKR 379,900</strong></span></li><li class="phone-ticker-card" data-price-source="https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/samsung/s-series/?per_page=36"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://altel.kz/images/eshop/1774379148-Samsung%20S26%20Cobalt%20Violet%20%282%29.png" alt="Samsung Galaxy S26" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">Samsung Galaxy S26</span><span class="ticker-storage">256 GB</span><strong class="ticker-price">LKR 274,900</strong></span></li><li class="phone-ticker-card" data-price-source="https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/?min_price=124980&amp;per_page=24"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://www.trippodo.com/1509512-large_default/google-pixel-11-pro-512gb-obsidian.jpg" alt="Google Pixel 11 Pro" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">Google Pixel 11 Pro</span><span class="ticker-storage">256 GB</span><strong class="ticker-price">LKR 359,900</strong></span></li><li class="phone-ticker-card" data-price-source="https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/?min_price=124980&amp;per_page=24"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://www.powerplanetonline.com/cdnassets/products/108525/google-pixel-11-pro-xl-fog-vista_2_ad_l.webp" alt="Google Pixel 11 Pro XL" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">Google Pixel 11 Pro XL</span><span class="ticker-storage">256 GB</span><strong class="ticker-price">LKR 414,900</strong></span></li></ul><ul class="phone-ticker-group" aria-hidden="true"><li class="phone-ticker-card" data-price-source="https://presentsolution.lk/product/apple-iphone-14-sri-lanka/"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://static.skyassets.com/contentstack/assets/blt143e20b03d72047e/bltab2d565224fbb987/6319db02937b9657b5f2b803/Carousel_iPhone14_Blue_Placement01-PreOrder.png?imageManager=true&amp;impolicy=resize&amp;width=1000" alt="" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">Apple iPhone 14</span><span class="ticker-storage">128 GB</span><strong class="ticker-price">LKR 202,999</strong></span></li><li class="phone-ticker-card" data-price-source="https://www.streetmobile.lk/products/iphone-18-pro-max"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://media.ldlc.com/r1600/ld/products/00/06/37/49/LD0006374991_0006374996_0006375001_0006375006.jpg" alt="" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">iPhone 18 Pro Max</span><span class="ticker-storage">256 GB</span><strong class="ticker-price">LKR 539,990</strong></span></li><li class="phone-ticker-card" data-price-source="https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/samsung/s-series/?per_page=36"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://cache.cil.ahamo.com/products/android/samsung-galaxy-s26-ultra-512gb-sc53g/ASC48161/ASC48161_L_01.jpg" alt="" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">Galaxy S26 Ultra</span><span class="ticker-storage">256 GB</span><strong class="ticker-price">LKR 379,900</strong></span></li><li class="phone-ticker-card" data-price-source="https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/samsung/s-series/?per_page=36"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://altel.kz/images/eshop/1774379148-Samsung%20S26%20Cobalt%20Violet%20%282%29.png" alt="" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">Samsung Galaxy S26</span><span class="ticker-storage">256 GB</span><strong class="ticker-price">LKR 274,900</strong></span></li><li class="phone-ticker-card" data-price-source="https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/?min_price=124980&amp;per_page=24"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://www.trippodo.com/1509512-large_default/google-pixel-11-pro-512gb-obsidian.jpg" alt="" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">Google Pixel 11 Pro</span><span class="ticker-storage">256 GB</span><strong class="ticker-price">LKR 359,900</strong></span></li><li class="phone-ticker-card" data-price-source="https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/?min_price=124980&amp;per_page=24"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://www.powerplanetonline.com/cdnassets/products/108525/google-pixel-11-pro-xl-fog-vista_2_ad_l.webp" alt="" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">Google Pixel 11 Pro XL</span><span class="ticker-storage">256 GB</span><strong class="ticker-price">LKR 414,900</strong></span></li></ul><ul class="phone-ticker-group" aria-hidden="true"><li class="phone-ticker-card" data-price-source="https://presentsolution.lk/product/apple-iphone-14-sri-lanka/"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://static.skyassets.com/contentstack/assets/blt143e20b03d72047e/bltab2d565224fbb987/6319db02937b9657b5f2b803/Carousel_iPhone14_Blue_Placement01-PreOrder.png?imageManager=true&amp;impolicy=resize&amp;width=1000" alt="" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">Apple iPhone 14</span><span class="ticker-storage">128 GB</span><strong class="ticker-price">LKR 202,999</strong></span></li><li class="phone-ticker-card" data-price-source="https://www.streetmobile.lk/products/iphone-18-pro-max"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://media.ldlc.com/r1600/ld/products/00/06/37/49/LD0006374991_0006374996_0006375001_0006375006.jpg" alt="" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">iPhone 18 Pro Max</span><span class="ticker-storage">256 GB</span><strong class="ticker-price">LKR 539,990</strong></span></li><li class="phone-ticker-card" data-price-source="https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/samsung/s-series/?per_page=36"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://cache.cil.ahamo.com/products/android/samsung-galaxy-s26-ultra-512gb-sc53g/ASC48161/ASC48161_L_01.jpg" alt="" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">Galaxy S26 Ultra</span><span class="ticker-storage">256 GB</span><strong class="ticker-price">LKR 379,900</strong></span></li><li class="phone-ticker-card" data-price-source="https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/samsung/s-series/?per_page=36"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://altel.kz/images/eshop/1774379148-Samsung%20S26%20Cobalt%20Violet%20%282%29.png" alt="" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">Samsung Galaxy S26</span><span class="ticker-storage">256 GB</span><strong class="ticker-price">LKR 274,900</strong></span></li><li class="phone-ticker-card" data-price-source="https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/?min_price=124980&amp;per_page=24"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://www.trippodo.com/1509512-large_default/google-pixel-11-pro-512gb-obsidian.jpg" alt="" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">Google Pixel 11 Pro</span><span class="ticker-storage">256 GB</span><strong class="ticker-price">LKR 359,900</strong></span></li><li class="phone-ticker-card" data-price-source="https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/?min_price=124980&amp;per_page=24"><span class="ticker-device-thumb"><span class="ticker-phone-fallback" aria-hidden="true"></span><img src="https://www.powerplanetonline.com/cdnassets/products/108525/google-pixel-11-pro-xl-fog-vista_2_ad_l.webp" alt="" width="56" height="56" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"></span><span class="ticker-phone-info"><span class="ticker-phone-name">Google Pixel 11 Pro XL</span><span class="ticker-storage">256 GB</span><strong class="ticker-price">LKR 414,900</strong></span></li></ul></div>
+</div>
+</div>
+<div class="phone-ticker-disclaimer">Market reference only. Prices and availability may change; installment terms are confirmed separately.</div>
+</section>
+
+<section class="intro" id="about">
+<div class="wrap intro-grid">
+<div class="intro-copy reveal">
+<div class="section-label">About Audrient PayLink</div>
+<h2 class="section-title">Smartphone ownership.<br><em>Simplified.</em></h2>
+<p class="section-desc">Audrient PayLink helps you take the first step toward purchasing the smartphone you need. Tell us your preferred device and requirements, and discuss the available installment arrangements before making a decision.</p>
+</div>
+<div class="feature-stack reveal delay">
+<article class="feature"><div class="feature-symbol" aria-hidden="true">≈</div><div><h3>Flexible payment inquiries</h3><p>Explore options that fit your purchase requirements.</p></div></article>
+<article class="feature"><div class="feature-symbol" aria-hidden="true">✓</div><div><h3>Easy first step</h3><p>Get in touch using a simple inquiry form.</p></div></article>
+<article class="feature"><div class="feature-symbol" aria-hidden="true">◇</div><div><h3>Understand the details</h3><p>Discuss eligibility, repayment terms and the next steps.</p></div></article>
+</div>
+</div>
+</section>
+<section class="merchant-network" id="merchants" aria-labelledby="merchantTitle">
+<div class="wrap merchant-layout">
+<div class="merchant-copy reveal">
+<div class="section-label">Merchant network · Sri Lanka</div>
+<h2 class="section-title" id="merchantTitle">One island.<br><em>More possibilities.</em></h2>
+<p class="section-desc">From Jaffna to the southern coast, discover how Audrient PayLink can connect your next smartphone inquiry with merchant options across Sri Lanka.</p>
+<a href="#inquiry" class="btn btn-primary" data-category="Smartphone installment">Ask about merchants near you <span aria-hidden="true">↗</span></a>
+</div>
+<figure class="merchant-map reveal delay">
+<canvas id="merchantNetworkMap" width="640" height="625" role="img" aria-label="Stylized 3D outline of Sri Lanka with illustrative regional location markers from Jaffna to Galle and Hambantota, including Colombo, Kandy, Anuradhapura, Trincomalee and Batticaloa.">Illustrative Sri Lanka regional coverage: Jaffna, Anuradhapura, Trincomalee, Kurunegala, Kandy, Batticaloa, Colombo, Badulla, Ratnapura, Galle and Hambantota.</canvas>
+<figcaption><span class="merchant-map-legend"><span class="merchant-map-dot" aria-hidden="true"></span> Illustrative locations</span><span class="merchant-map-divider" aria-hidden="true"></span><span>Contact us to confirm merchant availability.</span></figcaption>
+</figure>
+</div>
+</section>
+<section class="process" id="how">
+<div class="wrap">
+<div class="center reveal"><div class="section-label">How it works</div><h2 class="section-title">Your next phone in <em>three simple steps.</em></h2><p class="section-desc">Start an inquiry and find out what options may be available to you.</p></div>
+<div class="steps reveal">
+<article class="step"><div class="step-heading"><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10 5.3h4M11 18.4h2"/></svg></span><div class="step-no">Step 01</div></div><h3>Choose your smartphone.</h3><p>Identify the model you want to buy and tell us about your preferred payment arrangement.</p></article>
+<article class="step"><div class="step-heading"><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.7 6.6 8.3 6.5 8.3-6.5"/></svg></span><div class="step-no">Step 02</div></div><h3>Send your inquiry.</h3><p>Share your basic contact details so the team can respond to your request.</p></article>
+<article class="step"><div class="step-heading"><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2.3" fill="currentColor" stroke="none"/><circle cx="15" cy="12" r="2.3" fill="currentColor" stroke="none"/><circle cx="10" cy="18" r="2.3" fill="currentColor" stroke="none"/></svg></span><div class="step-no">Step 03</div></div><h3>Explore your options.</h3><p>Discuss availability, eligibility, repayment terms and any applicable costs before you decide.</p></article>
+</div>
+</div>
+</section>
+<section class="brand-loop" id="phoneBrands" aria-label="Smartphone brands">
+<div class="wrap brand-loop-head"><div class="section-label">Explore smartphone brands</div><button class="brand-loop-control" type="button" id="brandLoopPlayback" aria-pressed="false" aria-label="Pause smartphone brand marquee"><span class="brand-loop-pause" aria-hidden="true"></span><span id="brandLoopPlaybackText">Pause</span></button></div>
+<div class="brand-loop-viewport" tabindex="0" aria-label="Scrollable smartphone brands"><div class="brand-loop-track"><ul class="brand-loop-group"><li class="brand-loop-card"><span class="brand-wordmark brand-vivo" role="img" aria-label="Vivo">vivo</span></li><li class="brand-loop-card"><span class="brand-wordmark brand-honor" role="img" aria-label="HONOR">HONOR</span></li><li class="brand-loop-card"><span class="brand-wordmark brand-xiaomi" role="img" aria-label="Xiaomi"><span class="xiaomi-mark" aria-hidden="true">mi</span><span>xiaomi</span></span></li><li class="brand-loop-card"><span class="brand-wordmark brand-samsung" role="img" aria-label="Samsung">SAMSUNG</span></li><li class="brand-loop-card"><span class="brand-wordmark brand-tecno" role="img" aria-label="TECNO">TECNO</span></li></ul><ul class="brand-loop-group" aria-hidden="true"><li class="brand-loop-card"><span class="brand-wordmark brand-vivo" role="img" aria-label="Vivo">vivo</span></li><li class="brand-loop-card"><span class="brand-wordmark brand-honor" role="img" aria-label="HONOR">HONOR</span></li><li class="brand-loop-card"><span class="brand-wordmark brand-xiaomi" role="img" aria-label="Xiaomi"><span class="xiaomi-mark" aria-hidden="true">mi</span><span>xiaomi</span></span></li><li class="brand-loop-card"><span class="brand-wordmark brand-samsung" role="img" aria-label="Samsung">SAMSUNG</span></li><li class="brand-loop-card"><span class="brand-wordmark brand-tecno" role="img" aria-label="TECNO">TECNO</span></li></ul><ul class="brand-loop-group" aria-hidden="true"><li class="brand-loop-card"><span class="brand-wordmark brand-vivo" role="img" aria-label="Vivo">vivo</span></li><li class="brand-loop-card"><span class="brand-wordmark brand-honor" role="img" aria-label="HONOR">HONOR</span></li><li class="brand-loop-card"><span class="brand-wordmark brand-xiaomi" role="img" aria-label="Xiaomi"><span class="xiaomi-mark" aria-hidden="true">mi</span><span>xiaomi</span></span></li><li class="brand-loop-card"><span class="brand-wordmark brand-samsung" role="img" aria-label="Samsung">SAMSUNG</span></li><li class="brand-loop-card"><span class="brand-wordmark brand-tecno" role="img" aria-label="TECNO">TECNO</span></li></ul></div></div>
+</section>
+<section class="why-paylink" id="options" aria-labelledby="whyPaylinkTitle">
+<div class="wrap">
+<div class="center reveal why-paylink-copy"><div class="section-label">Why choose us</div><h2 class="section-title" id="whyPaylinkTitle">Making smartphone ownership <em>simpler.</em></h2></div>
+<div class="why-paylink-grid reveal">
+<article class="why-paylink-card"><span class="why-paylink-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="m13.4 2.8-8 11H11l-1 7.4 8.7-11.2h-5.8l.5-7.2Z"/></svg></span><h3>Simple inquiry process</h3><p>Start with a few essential details and discuss the next steps directly with our team.</p></article>
+<article class="why-paylink-card"><span class="why-paylink-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="3.5" y="5.5" width="17" height="15" rx="2.5"/><path d="M7.5 3v5M16.5 3v5M3.5 10.1h17M8 14h3m2.5 0h2.5m-8 3h3"/></svg></span><h3>Flexible installment options</h3><p>Explore available repayment arrangements based on your needs and eligibility.</p></article>
+<article class="why-paylink-card"><span class="why-paylink-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 6.5h12.1a2.8 2.8 0 0 1 2.8 2.8v2M4 6.5c0-1.1.8-2.1 1.9-2.4l9-2v4.4M4 6.5V17a2.8 2.8 0 0 0 2.8 2.8h10a2.8 2.8 0 0 0 2.8-2.8v-1.2"/><path d="M14.5 10.5h6.7v5.7h-6.7a2.8 2.8 0 0 1 0-5.7Z"/><path d="M15 13.3h.1"/></svg></span><h3>Initial payment guidance</h3><p>Discuss the upfront payment and monthly costs before choosing an arrangement.</p></article>
+<article class="why-paylink-card"><span class="why-paylink-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg></span><h3>Regional merchant network</h3><p>Ask about merchant availability for your preferred smartphone across Sri Lanka.</p></article>
+<article class="why-paylink-card"><span class="why-paylink-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"/><path d="M14 3v5h5M8.5 12h7M8.5 15.5h7"/></svg></span><h3>Clear payment details</h3><p>Review applicable costs, repayment schedules and terms before making a decision.</p></article>
+<article class="why-paylink-card"><span class="why-paylink-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="m12 3 7.5 3v5.8c0 4.6-3 7.4-7.5 9.2-4.5-1.8-7.5-4.6-7.5-9.2V6L12 3Z"/><path d="m8.8 12.1 2.2 2.2 4.4-4.6"/></svg></span><h3>No online payment required</h3><p>Send an initial inquiry without purchasing or making a payment on this website.</p></article>
+</div>
+</div>
+</section>
+<section class="faq" id="faq">
+<div class="wrap faq-grid">
+<div class="reveal"><div class="section-label">FAQs</div><h2 class="section-title">Good to <em>know.</em></h2><p class="section-desc">What you need to know before your first inquiry.</p></div>
+<div class="faq-list reveal delay">
+<details><summary>Can I purchase a phone directly through this website?</summary><p>No. This website lets you send an initial inquiry about a smartphone and possible installment options. It does not process purchases or payments.</p></details>
+<details><summary>Do I need to pay anything to inquire?</summary><p>No online payment is required to send an inquiry. Ask the team about any applicable costs before proceeding with an arrangement.</p></details>
+<details><summary>How do I find out whether I am eligible?</summary><p>Contact the team using the inquiry form. The applicable requirements and repayment terms depend on the arrangement and are not confirmed by the website.</p></details>
+<details><summary>How is my inquiry sent?</summary><p>Complete the form below and open an email draft addressed to Audrient PayLink. Review it and send it using your email app.</p></details>
+</div>
+</div>
+</section>
+<section class="phone-showcase" id="phoneShowcase" aria-label="Smartphone showcase">
+<figure class="phone-showcase-figure">
+<div class="phone-showcase-stage" id="phoneShowcaseStage">
+<img class="phone-showcase-image" id="phoneShowcaseImage" src="assets/showcase.jpg" width="1942" height="809" loading="lazy" decoding="async" alt="Illustrative luxury smartphone lineup featuring TECNO, vivo, HONOR, Xiaomi, Samsung and Apple phones on illuminated display stands">
+</div>
+<figcaption>Illustrative smartphone lineup · Model availability may vary.</figcaption>
+</figure>
+</section>
+<section class="inquiry" id="inquiry">
+<div class="wrap inquiry-grid">
+<div class="form-side reveal">
+<div class="section-label">Get in touch</div><h2 class="section-title">Your next phone<br>starts <em>here.</em></h2>
+<p class="section-desc">Let us know which smartphone you are interested in and how we can help.</p>
+<div class="note-block"><div><span class="check" aria-hidden="true">✓</span> No online payments or checkout.</div><div><span class="check" aria-hidden="true">✓</span> Simple, no-commitment inquiry.</div><div><span class="check" aria-hidden="true">✓</span> Discuss terms before making a decision.</div></div>
+</div>
+<div class="form-card reveal delay">
+<h3>Send an inquiry</h3>
+<p>Complete the details below. Fields marked * are required.</p>
+<form id="inquiryForm">
+<div class="fields">
+<div class="field"><label for="name">Full name *</label><input name="name" id="name" autocomplete="name" placeholder="Your full name" required maxlength="120"></div>
+<div class="field"><label for="phone">Phone number *</label><input name="phone" id="phone" type="tel" autocomplete="tel" placeholder="07X XXX XXXX" maxlength="30" required></div>
+<div class="field field-wide"><label for="email">Email address (optional)</label><input name="email" id="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="150"></div>
+<div class="field field-wide"><label for="category">Inquiry type *</label><select name="category" id="category" required><option value="">Choose an option</option><option>Smartphone installment</option><option>General payment plan inquiry</option><option>Other inquiry</option></select></div>
+<div class="field field-wide"><label for="model">Preferred smartphone model (optional)</label><input name="model" id="model" placeholder="E.g. Samsung, iPhone, Xiaomi" maxlength="120"></div>
+<div class="field field-wide"><label for="message">Your message *</label><textarea name="message" id="message" required maxlength="1000" placeholder="Tell us about the phone you want or your payment requirements."></textarea></div>
+</div>
+<label class="consent"><input type="checkbox" name="consent" required><span>I agree to be contacted regarding this inquiry. I understand this is not a loan or purchase agreement.</span></label>
+<button class="btn btn-primary send" type="submit">Open email inquiry</button>
+<p class="form-note">Your email app will open. Review the details and tap Send to submit your inquiry.</p>
+<div class="fallback" id="fallback" hidden><p id="status" role="status" aria-live="polite">Your email draft is ready. If your email app did not open, use the button above to retry, or copy the inquiry details.</p><textarea id="copyText" readonly aria-label="Prepared email inquiry"></textarea><button type="button" id="copyButton" class="btn btn-ghost">Copy inquiry details</button></div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer"><div class="wrap"><a class="brand" href="#home">Audrient <span>Pay<b>Link</b></span></a><small>© 2026 Audrient PayLink. All rights reserved.</small><a href="#inquiry">Contact</a></div></footer>
+<script>
+const menu=document.getElementById('menuToggle'),links=document.getElementById('links');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+document.querySelectorAll('[data-category]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('category').value=a.dataset.category;}));
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if('IntersectionObserver' in window&&!reduced){document.documentElement.classList.add('js');const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.05});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el))}
+const bar=document.getElementById('scrollbar'),hero=document.getElementById('hero'),heroImg=document.getElementById('heroImg');
+function progress(){const max=document.documentElement.scrollHeight-innerHeight;bar.style.width=(max?100*scrollY/max:0)+'%'}window.addEventListener('scroll',progress,{passive:true});progress();
+if(!reduced&&matchMedia('(pointer:fine)').matches){hero.addEventListener('pointermove',e=>{const rect=hero.getBoundingClientRect(),x=(e.clientX-rect.left)/rect.width-.5,y=(e.clientY-rect.top)/rect.height-.5;heroImg.style.transform='scale(1.035) translate('+(-x*12)+'px,'+(-y*8)+'px)'});hero.addEventListener('pointerleave',()=>{heroImg.style.transform='scale(1.02)'});}
+const form=document.getElementById('inquiryForm'),phone=document.getElementById('phone'),fallback=document.getElementById('fallback'),status=document.getElementById('status'),copyText=document.getElementById('copyText');
+phone.addEventListener('input',()=>phone.setCustomValidity(''));
+function makeEmail(fields){const clean=k=>String(fields[k]??'').trim();return 'Hello Audrient PayLink,\n\nI would like to inquire about smartphone installment payment options.\n\nFull name: '+clean('name')+'\nContact number: '+clean('phone')+'\nEmail: '+(clean('email')||'Not provided')+'\nInquiry type: '+clean('category')+'\nPreferred smartphone: '+(clean('model')||'Not specified')+'\n\nMessage:\n'+clean('message')+'\n\nI agree to be contacted about this inquiry.\n\nThank you.'}
+form.addEventListener('submit',e=>{e.preventDefault();const digitCount=phone.value.replace(/\D/g,'').length;phone.setCustomValidity(digitCount<7||digitCount>15||!/^\+?[\d\s().-]+$/.test(phone.value.trim())?'Please enter a valid contact number.':'');if(!form.reportValidity())return;const fields=Object.fromEntries(new FormData(form));const body=makeEmail(fields);copyText.value=body;fallback.hidden=false;status.textContent='Your email draft is ready. If your email app did not open, use the button above to retry, or copy the inquiry details.';const uri='mailto:gemnadsolutions@gmail.com?subject='+encodeURIComponent('Audrient PayLink — Smartphone inquiry')+'&body='+encodeURIComponent(body);location.href=uri;});
+document.getElementById('copyButton').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(copyText.value);status.textContent='Inquiry details copied. Paste them into the email draft opened by the form.'}catch{copyText.focus();copyText.select();status.textContent='The inquiry text is selected. Copy it manually and paste it into the email draft opened by the form.'}});
+</script>
+
+<script>
+(function(){const ticker=document.getElementById('phonePriceTicker'),button=document.getElementById('tickerPlayback'),text=document.getElementById('tickerPlaybackText');if(!ticker||!button||!text)return;button.addEventListener('click',()=>{const paused=ticker.classList.toggle('is-paused');button.setAttribute('aria-pressed',String(paused));button.setAttribute('aria-label',paused?'Resume phone price ticker':'Pause phone price ticker');text.textContent=paused?'Play':'Pause';});})();
+</script>
+
+<script>
+(function(){
+  'use strict';
+  const canvas=document.getElementById('merchantNetworkMap');
+  if(!canvas||!canvas.getContext)return;
+  const ctx=canvas.getContext('2d');
+  if(!ctx)return;
+  // Stylized coastline: geographic reference from countriesgeojson (LKA) and UN Geospatial's Sri Lanka map.
+  // Regional points are cities for illustration, NOT confirmed merchant premises.
+  const coastline=[
+    [80.03,9.82],[80.15,9.824],[80.27,9.79],[80.37,9.74],[80.48,9.65],[80.56,9.52],
+    [80.69,9.38],[80.838818,9.268427],[80.94,9.11],[81.03,8.95],[81.13,8.81],
+    [81.21,8.70],[81.25,8.59],[81.31,8.52],[81.30,8.47],[81.25,8.46],[81.29,8.41],
+    [81.38,8.32],[81.42,8.16],[81.51,8.05],[81.60,7.91],[81.66,7.80],[81.73,7.72],
+    [81.78,7.60],[81.82,7.46],[81.86,7.34],[81.86,7.18],[81.88,7.03],
+    [81.84,6.91],[81.79,6.80],[81.72,6.65],[81.64,6.48],[81.55,6.41],[81.48,6.32],
+    [81.39,6.27],[81.28,6.22],[81.21,6.16],[81.10,6.12],[80.98,6.05],[80.86,6.02],
+    [80.74,5.98],[80.62,5.96],[80.48,5.94],[80.35,5.97],[80.22,6.02],[80.12,6.08],
+    [80.05,6.18],[79.99,6.30],[79.94,6.44],[79.90,6.57],[79.87,6.76],[79.85,6.91],
+    [79.85,7.06],[79.83,7.22],[79.83,7.37],[79.82,7.52],[79.79,7.70],[79.72,7.84],
+    [79.71,7.98],[79.70,8.12],[79.695,8.20],[79.80,8.29],[79.82,8.39],[79.83,8.51],
+    [79.94,8.62],[79.96,8.75],[79.95,8.85],[79.99,9.00],[80.07,9.13],[80.13,9.26],
+    [80.19,9.37],[80.25,9.46],[80.39,9.53],[80.28,9.58],[80.16,9.59],[80.04,9.64],
+    [79.94,9.67],[79.95,9.74],[80.03,9.82]
+  ];
+  const islands=[[[79.84,9.71],[79.89,9.75],[79.94,9.72],[79.93,9.64],[79.88,9.62],[79.84,9.67]],[[79.68,9.54],[79.75,9.59],[79.80,9.56],[79.80,9.50],[79.72,9.48]],[[79.80,8.99],[79.88,9.04],[79.97,9.01],[79.96,8.94],[79.87,8.95]]];
+  const cities=[
+    ['Jaffna',80.0167,9.65,'left',-12],
+    ['Kilinochchi',80.40,9.38,null,0],
+    ['Mannar',79.91,8.98,null,0],
+    ['Vavuniya',80.50,8.75,null,0],
+    ['Mullaittivu',80.81,9.27,null,0],
+    ['Anuradhapura',80.4167,8.3333,'left',-12],
+    ['Trincomalee',81.2333,8.5667,'right',-8],
+    ['Puttalam',79.83,8.03,null,0],
+    ['Polonnaruwa',81.00,7.94,null,0],
+    ['Kurunegala',80.36,7.49,'left',-6],
+    ['Batticaloa',81.70,7.7167,'right',0],
+    ['Kandy',80.64,7.29,'right',-3],
+    ['Ampara',81.68,7.30,null,0],
+    ['Gampaha',80.00,7.09,null,0],
+    ['Colombo',79.8667,6.90,'left',-1],
+    ['Nuwara Eliya',80.77,6.97,null,0],
+    ['Badulla',81.0487,6.9833,'right',0],
+    ['Ratnapura',80.40,6.68,'left',6],
+    ['Kalutara',79.96,6.58,null,0],
+    ['Monaragala',81.34,6.89,null,0],
+    ['Galle',80.2167,6.0333,'left',-2],
+    ['Matara',80.55,5.95,null,0],
+    ['Hambantota',81.1287,6.1223,'right',5]
+  ];
+  const W=640,H=625, project=(lon,lat)=>[320+(lon-80.76)*137,51+(9.824-lat)*137];
+  const points=cities.map((c,i)=>({name:c[0],xy:project(c[1],c[2]),side:c[3],dy:c[4],i}));
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+  const layer=document.createElement('canvas');
+  const bg=layer.getContext('2d');
+  if(!bg)return;
+  let scale=1, dpr=1, running=false, visible=true, frame=0, last=0;
+  function shape(c,dy=0,dx=0){
+    c.beginPath();
+    for(const poly of [coastline,...islands]){
+      poly.forEach((p,i)=>{const [x,y]=project(p[0],p[1]);i===0?c.moveTo(x+dx,y+dy):c.lineTo(x+dx,y+dy)});
+      c.closePath();
+    }
+  }
+  function circle(c,x,y,r){c.beginPath();c.arc(x,y,r,0,Math.PI*2)}
+  function buildBase(){
+    bg.setTransform(scale*dpr,0,0,scale*dpr,0,0);
+    bg.clearRect(0,0,W,H);
+    // Soft halo and thin orbital lines, blended into the section's ambient background.
+    const glow=bg.createRadialGradient(323,325,35,323,325,300);
+    glow.addColorStop(0,'#7343be38');glow.addColorStop(.65,'#3a225d25');glow.addColorStop(1,'#140d2600');
+    bg.fillStyle=glow;bg.fillRect(0,0,W,H);
+    [142,210,268].forEach((r,i)=>{bg.beginPath();bg.ellipse(320,330,r,r*.92,-.29,0,Math.PI*2);bg.lineWidth=1;bg.strokeStyle=['#a58aff20','#8d6cdb18','#8d6cdb12'][i];bg.stroke()});
+    bg.save();bg.shadowBlur=42;bg.shadowColor='#a16aff60';shape(bg,15,5);bg.fillStyle='#10091d';bg.fill();bg.restore();
+    for(let depth=17;depth>=1;depth--){shape(bg,depth*.88,depth*.3);bg.fillStyle=depth%3===0?'#2f1859':'#2a164f';bg.fill();bg.strokeStyle=depth===17?'#a477ff91':'#7547c132';bg.lineWidth=1;bg.stroke()}
+    const face=bg.createLinearGradient(160,80,470,550);
+    face.addColorStop(0,'#583ba5');face.addColorStop(.46,'#352261');face.addColorStop(1,'#201337');
+    shape(bg);bg.fillStyle=face;bg.fill();
+    bg.save();shape(bg);bg.clip();
+    const surfaceGlint=bg.createRadialGradient(246,195,0,246,195,310);
+    surfaceGlint.addColorStop(0,'#bb8dff40');surfaceGlint.addColorStop(1,'#b287fd00');
+    bg.fillStyle=surfaceGlint;bg.fillRect(0,0,W,H);
+    // Delicate etched 3D mesh and highlights.
+    bg.strokeStyle='#cbb3ff13';bg.lineWidth=.65;
+    for(let x=-600;x<700;x+=21){bg.beginPath();bg.moveTo(x,25);bg.lineTo(x+300,605);bg.stroke()}
+    for(let y=0;y<750;y+=22){bg.beginPath();bg.moveTo(100,y);bg.lineTo(540,y-105);bg.stroke()}
+    for(let x=150;x<500;x+=15)for(let y=45;y<600;y+=15){circle(bg,x,y,.85);bg.fillStyle='#ccabff40';bg.fill()}
+    const anchor=points.find(p=>p.name==='Kandy').xy;
+    points.forEach((p,i)=>{if(p.name==='Kandy')return;const [x,y]=p.xy;bg.beginPath();bg.moveTo(anchor[0],anchor[1]);bg.quadraticCurveTo((x+anchor[0])/2+(i%2?15:-15),(y+anchor[1])/2,x,y);bg.strokeStyle=p.side?'#c8b0ff45':'#c8b0ff25';bg.lineWidth=p.side?.9:.6;bg.stroke()});
+    bg.restore();
+    shape(bg);bg.strokeStyle='#d2b5ff';bg.lineWidth=1.55;bg.shadowColor='#9d65ff';bg.shadowBlur=9;bg.stroke();bg.shadowBlur=0;
+    const mapGlow=bg.createLinearGradient(190,50,450,590);mapGlow.addColorStop(0,'#efdaff');mapGlow.addColorStop(.45,'#a784f4');mapGlow.addColorStop(1,'#6740a9');
+    shape(bg);bg.strokeStyle=mapGlow;bg.lineWidth=.85;bg.stroke();
+  }
+  function draw(t){
+    ctx.setTransform(scale*dpr,0,0,scale*dpr,0,0);
+    ctx.clearRect(0,0,W,H);
+    ctx.drawImage(layer,0,0,layer.width,layer.height,0,0,W,H);
+    const mobile=canvas.clientWidth<470, font=Math.max(13,10.4/scale);
+    for(const p of points){
+      const [x,y]=p.xy, major=p.side!==null;
+      if(!reduce.matches&&major){
+        const progress=((t/1900+p.i*.131)%1);
+        circle(ctx,x,y,6+progress*13);ctx.strokeStyle='rgba(185,246,74,'+((1-progress)*.46)+')';ctx.lineWidth=1;ctx.stroke()
+      }
+      circle(ctx,x,y,major?6.5:4.6);ctx.fillStyle=major?'#b9f64a26':'#b9f64a15';ctx.fill();
+      ctx.shadowBlur=major?9:5;ctx.shadowColor='#b9f64a';circle(ctx,x,y,major?3.2:2.2);ctx.fillStyle=major?'#d5ff85':'#b9f64a';ctx.fill();ctx.shadowBlur=0;
+    }
+    const mobileLabels=new Set(['Jaffna','Anuradhapura','Trincomalee','Batticaloa','Kandy','Colombo','Badulla','Galle','Hambantota']);
+    for(const p of points){
+      if(!p.side||(mobile&&!mobileLabels.has(p.name)))continue;
+      const [x,y]=p.xy, left=p.side==='left', dir=left?-1:1;
+      const endX=left?Math.max(22,x-24):Math.min(614,x+25), endY=y+p.dy;
+      ctx.beginPath();ctx.moveTo(x+dir*7,y);ctx.lineTo(x+dir*14,endY);ctx.lineTo(endX,endY);
+      ctx.strokeStyle='#c6b0ff91';ctx.lineWidth=.8;ctx.stroke();
+      ctx.font='600 '+font+'px Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif';
+      ctx.textAlign=left?'right':'left';ctx.textBaseline='middle';
+      ctx.fillStyle='#ede5ff';ctx.shadowColor='#0b0913';ctx.shadowBlur=5;
+      ctx.fillText(p.name,endX+dir*5,endY);ctx.shadowBlur=0;
+    }
+  }
+  function animate(t){if(!running)return;if(t-last>32){draw(t);last=t}frame=requestAnimationFrame(animate)}
+  function updateAnimation(){const shouldRun=visible&&!reduce.matches&&!document.hidden;if(shouldRun&&!running){running=true;frame=requestAnimationFrame(animate)}else if(!shouldRun&&running){running=false;cancelAnimationFrame(frame);draw(0)}}
+  function resize(){const width=canvas.getBoundingClientRect().width;if(width<1)return;scale=width/W;dpr=Math.min(window.devicePixelRatio||1,2);canvas.width=Math.round(W*scale*dpr);canvas.height=Math.round(H*scale*dpr);layer.width=canvas.width;layer.height=canvas.height;buildBase();draw(0)}
+  resize();
+  if('ResizeObserver' in window){new ResizeObserver(resize).observe(canvas)}else{window.addEventListener('resize',resize,{passive:true})}
+  if('IntersectionObserver' in window){new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;updateAnimation()},{rootMargin:'120px'}).observe(canvas)}
+  if(reduce.addEventListener)reduce.addEventListener('change',()=>{draw(0);updateAnimation()});
+  document.addEventListener('visibilitychange',updateAnimation);
+  updateAnimation();
+})();
+</script>
+
+<script>
+(function(){
+const strip=document.getElementById('phoneBrands'),toggle=document.getElementById('brandLoopPlayback'),label=document.getElementById('brandLoopPlaybackText');
+if(!strip||!toggle||!label)return;
+toggle.addEventListener('click',()=>{
+const paused=strip.classList.toggle('is-paused');
+toggle.setAttribute('aria-pressed',String(paused));
+toggle.setAttribute('aria-label',paused?'Resume smartphone brand marquee':'Pause smartphone brand marquee');
+label.textContent=paused?'Resume':'Pause';
+});
+})();
+</script>
+
+<script>
+(function(){
+  'use strict';
+  const stage=document.getElementById('phoneShowcaseStage'),image=document.getElementById('phoneShowcaseImage');
+  const motion=matchMedia('(prefers-reduced-motion: reduce)');
+  if(stage&&image){
+    let parallaxFrame=0;
+    function moveShowcase(){
+      parallaxFrame=0;
+      if(motion.matches){image.style.setProperty('--showcase-offset','0px');return}
+      const rect=stage.getBoundingClientRect(),vh=window.innerHeight||document.documentElement.clientHeight;
+      if(rect.bottom<0||rect.top>vh)return;
+      const progress=Math.max(-1,Math.min(1,((rect.top+rect.height/2)-vh/2)/(vh*.66+rect.height/2)));
+      const limit=rect.width<761?rect.height*.005:Math.min(12,rect.height*.011);
+      image.style.setProperty('--showcase-offset',(-progress*limit).toFixed(2)+'px');
+    }
+    function scheduleShowcase(){if(!parallaxFrame)parallaxFrame=requestAnimationFrame(moveShowcase)}
+    window.addEventListener('scroll',scheduleShowcase,{passive:true});
+    window.addEventListener('resize',scheduleShowcase,{passive:true});
+    if(motion.addEventListener)motion.addEventListener('change',scheduleShowcase);
+    scheduleShowcase();
+  }
+  const canvas=document.getElementById('snowfallCanvas'),button=document.getElementById('snowToggle'),label=document.getElementById('snowToggleText');
+  if(!canvas||!button||!label||!canvas.getContext)return;
+  const ctx=canvas.getContext('2d');if(!ctx)return;
+  const preferenceKey='paylink-snowfall-enabled';
+  let stored=null;
+  try{stored=window.localStorage.getItem(preferenceKey)}catch{}
+  let enabled=stored==='on'||(stored!=='off'&&!motion.matches);
+  let width=0,height=0,dpr=1,flakes=[],frame=0,last=0;
+  function random(min,max){return min+Math.random()*(max-min)}
+  function makeFlake(initial){return {x:random(0,width),y:initial?random(0,height):random(-30,-3),r:random(.85,2.75),speed:random(14,40),phase:random(0,Math.PI*2),drift:random(4,12),alpha:random(.23,.67)}}
+  function resizeSnow(){
+    width=window.innerWidth||document.documentElement.clientWidth;
+    height=window.innerHeight||document.documentElement.clientHeight;
+    dpr=Math.min(window.devicePixelRatio||1,1.8);
+    canvas.width=Math.max(1,Math.round(width*dpr));canvas.height=Math.max(1,Math.round(height*dpr));
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    const count=Math.max(18,Math.min(width<761?31:68,Math.round(width*height/22000)));
+    flakes=Array.from({length:count},()=>makeFlake(true));
+  }
+  function clearSnow(){ctx.clearRect(0,0,width,height)}
+  function fall(now){
+    frame=0;
+    if(!enabled||document.hidden)return;
+    const dt=last?Math.min((now-last)/1000,.05):0;last=now;
+    clearSnow();
+    for(let i=0;i<flakes.length;i++){
+      const f=flakes[i];f.y+=f.speed*dt;f.phase+=dt*.55;f.x+=Math.sin(f.phase)*f.drift*dt;
+      if(f.y>height+8){flakes[i]=makeFlake(false);continue}
+      if(f.x<-6)f.x=width+6;else if(f.x>width+6)f.x=-6;
+      ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,Math.PI*2);ctx.fillStyle='rgba(244,249,255,'+f.alpha.toFixed(2)+')';ctx.fill();
+    }
+    frame=requestAnimationFrame(fall);
+  }
+  function stopSnow(){if(frame)cancelAnimationFrame(frame);frame=0;last=0;clearSnow()}
+  function startSnow(){if(!enabled||document.hidden||frame)return;last=0;resizeSnow();frame=requestAnimationFrame(fall)}
+  function refreshState(){
+    button.hidden=false;button.setAttribute('aria-pressed',String(enabled));
+    button.title=enabled?'Turn off snowfall':'Turn on snowfall';label.textContent=enabled?'Snow on':'Snow off';
+    canvas.hidden=!enabled;
+    if(enabled)startSnow();else stopSnow();
+  }
+  button.addEventListener('click',()=>{enabled=!enabled;try{window.localStorage.setItem(preferenceKey,enabled?'on':'off')}catch{}refreshState()});
+  window.addEventListener('resize',()=>{if(enabled){resizeSnow();startSnow()}},{passive:true});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopSnow();else if(enabled)startSnow()});
+  if(motion.addEventListener)motion.addEventListener('change',e=>{if(e.matches){enabled=false;refreshState()}});
+  refreshState();
+})();
+</script>
+</body>
+</html>
