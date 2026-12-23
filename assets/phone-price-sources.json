@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-12-23",
+  "currency": "LKR",
+  "disclaimer": "Indicative Sri Lankan retail market references, not Audrient PayLink offers. Prices and availability may change.",
+  "models": [
+    {
+      "name": "Apple iPhone 14",
+      "storage": "128 GB",
+      "price": 202999,
+      "image": "https://static.skyassets.com/contentstack/assets/blt143e20b03d72047e/bltab2d565224fbb987/6319db02937b9657b5f2b803/Carousel_iPhone14_Blue_Placement01-PreOrder.png?imageManager=true&impolicy=resize&width=1000",
+      "priceSource": "https://presentsolution.lk/product/apple-iphone-14-sri-lanka/"
+    },
+    {
+      "name": "iPhone 18 Pro Max",
+      "storage": "256 GB",
+      "price": 539990,
+      "image": "https://media.ldlc.com/r1600/ld/products/00/06/37/49/LD0006374991_0006374996_0006375001_0006375006.jpg",
+      "priceSource": "https://www.streetmobile.lk/products/iphone-18-pro-max"
+    },
+    {
+      "name": "Galaxy S26 Ultra",
+      "storage": "256 GB",
+      "price": 379900,
+      "image": "https://cache.cil.ahamo.com/products/android/samsung-galaxy-s26-ultra-512gb-sc53g/ASC48161/ASC48161_L_01.jpg",
+      "priceSource": "https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/samsung/s-series/?per_page=36"
+    },
+    {
+      "name": "Samsung Galaxy S26",
+      "storage": "256 GB",
+      "price": 274900,
+      "image": "https://altel.kz/images/eshop/1774379148-Samsung%20S26%20Cobalt%20Violet%20%282%29.png",
+      "priceSource": "https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/samsung/s-series/?per_page=36"
+    },
+    {
+      "name": "Google Pixel 11 Pro",
+      "storage": "256 GB",
+      "price": 359900,
+      "image": "https://www.trippodo.com/1509512-large_default/google-pixel-11-pro-512gb-obsidian.jpg",
+      "priceSource": "https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/?min_price=124980&per_page=24"
+    },
+    {
+      "name": "Google Pixel 11 Pro XL",
+      "storage": "256 GB",
+      "price": 414900,
+      "image": "https://www.powerplanetonline.com/cdnassets/products/108525/google-pixel-11-pro-xl-fog-vista_2_ad_l.webp",
+      "priceSource": "https://celltronics.lk/product-category/mobile-phones-price-in-sri-lanka/?min_price=124980&per_page=24"
+    }
+  ]
+}
